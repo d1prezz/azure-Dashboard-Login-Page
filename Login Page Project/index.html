@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+</head>
+<body>
+    </div>
+
+    <div class="box">
+        <img src="logo.PNG" alt="Dashboard Icon" width="150" height="100">
+        <h3>Email</h3>
+        <input type="email" placeholder="Enter your email" required>
+        <h3>Password</h3>
+        <input type="password" placeholder="Enter your password" required>
+        
+        <div class="links">
+            <a href="example.com">Forgot password?</a>
+            <a href="example.com">Don't have an account? Sign up</a>
+        </div>
+
+        <button>Log in</button>
+    </div>
+</body>
+
+<style>
+   body {
+      margin: 0;
+      height: 100vh;
+      background: url("back.png") no-repeat center center;
+      background-size: cover;
+      font-family: Arial, Helvetica, sans-serif;
+   }
+
+   .box {
+      width: 900px;
+      height: 550px;
+      background-color: white;
+      margin: 20px auto;
+      border-radius: 10px;
+      box-shadow: 3px 3px 10px #fffffff3;
+      box-sizing: border-box;
+      text-align : center;
+      padding: 20px;
+      margin: 60px auto;
+   }
+
+   h3 {
+      margin: 20px 0 20px 0;
+      font-weight: bold;
+      display: flex;
+      flex: 0.5;
+      margin-left: 10%;
+   }
+
+   input[type="email"],
+   input[type="password"] {
+      width: 80%;
+      padding: 2px;
+      border: none;
+      outline: none;
+      border-bottom: 2px solid black;
+      font-family: Arial, Helvetica, sans-serif;
+      color: rgb(0, 0, 0);
+   }
+
+   input::placeholder {
+      color: rgba(52, 58, 55, 0.359);
+   }
+
+   .links {
+      display: flex;
+      justify-content: space-between;
+      width: 80%;
+      margin: 20px auto 0 auto;
+   }
+
+   .links a {
+      color: rgb(0, 157, 255);
+      text-decoration: none;
+      font-weight: bold;
+   }
+
+   .box button {
+      margin-top: 20px;
+      padding: 10px 20px;
+      background-color: rgb(0, 157, 255);
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: bold;
+   }
+</style>
+</html>
